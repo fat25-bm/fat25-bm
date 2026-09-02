@@ -43,7 +43,7 @@ Currently focused on my **Final Year Project (PFE)** and strengthening my front-
 ## 📫 Let's Connect
 - 💼 LinkedIn:https://www.linkedin.com/in/fatma-ezzahra-ben-miled-b60645245/
 - 📧 Email:fatmaezzahraBM@bizerte.r-iset.tn
-- 🌐 Portfolio: https://fat25-bm.github.io/fatma-portfolio/index.html
+- 🌐 Portfolio: https://fat25-bm.github.io/fatma-portfolio/index.html](https://github.com/fat25-bm/fatma-portfolio/blob/main/index.html
 
 ---
 
